@@ -1,0 +1,20 @@
+user jarvis
+topic readwrite jarvis/sensors/+/state
+topic readwrite jarvis/sensors/+/availability
+topic write homeassistant/sensor/+/+/config
+
+user homeassistant
+topic read jarvis/sensors/+/state
+topic read jarvis/sensors/+/availability
+topic read homeassistant/sensor/+/+/config
+topic readwrite homeassistant/status
+
+user jarvis_light_controller
+topic write jarvis/lights/test_light/get
+topic write jarvis/lights/test_light/set
+topic read jarvis/lights/test_light/state
+
+user jarvis_light_device
+topic read jarvis/lights/test_light/get
+topic read jarvis/lights/test_light/set
+topic write jarvis/lights/test_light/state

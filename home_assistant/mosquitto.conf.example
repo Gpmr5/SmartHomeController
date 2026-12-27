@@ -1,0 +1,9 @@
+# For a LAN connection replace 127.0.0.1 with the broker machine's LAN IP.
+# Start Mosquitto from the project directory so these relative paths resolve.
+listener 1883 127.0.0.1
+allow_anonymous false
+password_file .mqtt/users
+acl_file .mqtt/acl
+persistence true
+persistence_location .mqtt/data/
+autosave_interval 30

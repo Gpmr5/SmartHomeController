@@ -1,0 +1,12 @@
+title: JARVIS
+views:
+  - title: "Зочны өрөө"
+    path: jarvis-sensor
+    cards:
+      - type: entities
+        title: "Зочны өрөө"
+        entities:
+          - entity: sensor.jarvis_pi_room_temperature
+            name: Температур
+          - entity: sensor.jarvis_pi_room_humidity
+            name: Чийгшил
